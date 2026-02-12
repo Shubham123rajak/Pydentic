@@ -1,0 +1,2 @@
+# Pydentic
+Pydentic learning basis
